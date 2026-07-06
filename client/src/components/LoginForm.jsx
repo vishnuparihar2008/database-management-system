@@ -58,7 +58,7 @@ const LoginForm = ({ role, title, subtitle }) => {
                 onChange={(e) => setEmail(e.target.value)}
                 required
                 placeholder="name@example.com"
-                className="w-full px-4 py-2.5 bg-slate-50/50 border border-slate-200 rounded-md focus:outline-none focus:ring-2 focus:ring-lime-500/20 focus:border-lime-400 transition-all duration-200 text-sm placeholder:text-slate-400"
+                className="w-full px-4 py-2.5 bg-slate-50/50 border border-slate-200 rounded-md focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-400 transition-all duration-200 text-sm placeholder:text-slate-400"
               />
             </div>
             <div>
@@ -76,7 +76,7 @@ const LoginForm = ({ role, title, subtitle }) => {
                   onChange={(e) => setPassword(e.target.value)}
                   required
                   placeholder="Password"
-                  className="w-full px-4 py-2.5 bg-slate-50/50 border border-slate-200 rounded-md focus:outline-none focus:ring-2 focus:ring-lime-500/20 focus:border-lime-400 transition-all duration-200 text-sm placeholder:text-slate-400 pr-11"
+                  className="w-full px-4 py-2.5 bg-slate-50/50 border border-slate-200 rounded-md focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-400 transition-all duration-200 text-sm placeholder:text-slate-400 pr-11"
                 />
                 <button
                   type="button"
@@ -95,7 +95,7 @@ const LoginForm = ({ role, title, subtitle }) => {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3 bg-linear-to-r from-lime-600 to-lime-500 text-white rounded-md text-sm font-semibold hover:from-lime-700 hover:to-lime-600 disabled:opacity-50 transition-all duration-200 shadow-lg shadow-lime-500/25 active:scale-[0.98] flex items-center justify-center"
+              className="w-full py-3 bg-linear-to-r from-rose-600 to-rose-500 text-white rounded-md text-sm font-semibold hover:from-rose-700 hover:to-rose-600 disabled:opacity-50 transition-all duration-200 shadow-lg shadow-rose-500/25 active:scale-[0.98] flex items-center justify-center"
             >
               {loading && <Loader2Icon className="animate-spin h-4 w-4 mr-2" />}
               Sign in

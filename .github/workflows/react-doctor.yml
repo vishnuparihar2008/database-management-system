@@ -1,0 +1,20 @@
+name: React Doctor Code Review
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  react-doctor-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # Required to accurately diff against the base branch
+
+      - name: Run React Doctor
+        uses: millionco/react-doctor@main
+        with:
+          diff: ${{ github.base_ref }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
